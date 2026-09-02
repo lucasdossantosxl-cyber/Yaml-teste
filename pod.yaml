@@ -1,0 +1,40 @@
+template_contrato: &contrato_padrao
+  carga_horaria: "40h"
+  modelo: "Híbrido"
+  beneficios: [VR, VT, Plano de Saude]
+
+# Configurações Gerais da Empresa
+empresa: "Verif Empresa"
+localizacao: "SP"
+cadastro_ativo: true
+
+# Lista de Funcionários
+funcionarios:
+  - nome: "Leo"
+    time: "Brasil"
+    contatos:
+      email: "leo@veriff.com.br"
+      slack: "@leo.IT"
+    skills: [docker, yaml, linux, offboarding]
+    <<: *contrato_padrao
+
+  - nome: "Lucas"
+    time: "Japão"
+    contato:
+      email: "lucas@verif.com.br"
+      slack: "@lucas.ops"
+    skills: [AWS, Terraform, Python]
+    <<: *contrato_padrao
+
+  - nome: "Gabriel"
+    time: "Indeciso"
+    contato:
+      email: "gabriel@verif.com.br"
+      slack: "@gabriel.vs"
+    skills: [verificaçao, fifa, esportes]
+    <<: *contrato_padrao
+
+    # Uso de Bloco Literal (|) para manter as quebras de linha na observação
+    observacoes: |
+      O funcionário ainda não decidiu entre o time do Brasil ou do Japão.
+      Aguardando a definição do fuso horário na próxima sprint.
